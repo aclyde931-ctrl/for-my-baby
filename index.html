@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Game For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="hearts" id="heartsContainer"></div>
+
+    <div class="game-container" id="gameBox">
+        <h1>Love Puzzle 💖</h1>
+        <div class="level-indicator" id="levelTitle">Level 1</div>
+        <div class="encouragement" id="cheerMessage">You can do it, my love!</div>
+        
+        <p>Unscramble the love-themed word:</p>
+        <div class="scrambled-word" id="scrambledWord">ETRAH</div>
+        <div class="hint" id="wordHint">Hint: Beats for you.</div>
+
+        <form id="puzzleForm" onsubmit="checkAnswer(event)">
+            <input type="text" id="userInput" placeholder="Type your answer here..." autocomplete="off" required>
+            <br>
+            <button type="submit">Submit Answer</button>
+        </form>
+
+        <div class="secret-collection">
+            Collected Letters: <span class="collected-letters" id="collectedDisplay">_ _ _</span>
+        </div>
+    </div>
+
+    <div class="modal" id="messageModal">
+        <div class="modal-content">
+            <h2>✨ Puzzle Solved! ✨</h2>
+            <p>You unlocked a secret letter:</p>
+            <div class="letter-reveal" id="secretLetter">Y</div>
+            <div class="modal-message" id="loveMessage">Love message goes here...</div>
+            <button onclick="nextLevel()" id="modalBtn">Next Level</button>
+        </div>
+    </div>
+
+</body>
+</html>
